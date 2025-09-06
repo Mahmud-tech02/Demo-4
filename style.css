@@ -1,0 +1,529 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+img{
+    width: 300px;
+}
+.container{
+    width: 100%;
+    max-width: 1400px;
+    background: #ffffff;
+}
+.section-1{
+    width: 100%;
+    height: 72vh;
+    background: #fff;
+    overflow: hidden;
+}
+header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+    margin: 1rem auto;
+}
+header .logo{
+    font-size: 22px;
+    color: #000000;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+nav{
+    display: flex;
+}
+nav li{
+    padding: .6rem 1.5rem;
+    font-size: 15px;
+    font-weight: 500;
+}
+nav li a{
+    color: #000000;
+}
+nav li a:hover{
+    color: blue;
+}
+header .btn{
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    border: none;
+    border-radius: 1rem;
+    background: #000000;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+header .btn:hover{
+    color: #f3f3f3;
+    transform: translateY(-3px);
+}
+.section-hilight{
+    width: 95%;
+    height: 60vh;
+    background: url(img/sky.jpeg);
+    background-position: center;
+    background-size: cover;
+    border-radius: 20px;
+    padding: 1rem 2rem;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+.section-hilight img{
+    width: 650px;
+    position: relative;
+    top: -950px;
+    left: 800px;
+}
+.text-content {
+    position: relative;
+    left: 60px;
+    top: -150px;
+}
+.round{
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 1px solid black;
+    background: white;
+    text-align: center;
+    align-content: center;
+    position: relative;
+    left: -50px;
+    margin: 60px 0;
+    z-index: 1;
+}
+.line{
+    width: 2px;
+    height: 200px;
+    background: black;
+    position: relative;
+    top: -272px;
+    left: -33px;
+}
+.texts{
+    position: relative;
+    top: -480px;
+}
+.texts p{
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+.texts h1{
+    font-size: 55px;
+    width: 50%;
+    margin-bottom: 25px;
+}
+.btn{
+    background: #008cff;
+    display: inline;
+    padding: .5rem 1rem;
+    border-radius: 15px;
+    color: white;
+}
+.rounds{
+    width: 45px;
+    height: 45px;
+    background: white;
+    border-radius: 50%;
+    font-size: 15px;
+    text-align: center;
+    align-content: center;
+    position: relative;
+    left: 180px;
+    top: -30px;
+    box-shadow: 0 0 2px black;
+}
+.right-conner{
+    width: 300px;
+    height: 100px;
+    border-radius: 30px;
+    background: #f3f3f3;
+    position: relative;
+    top: -100px;
+    left: 950px;
+}
+.after{
+    width: 350px;
+    height: 140px;
+    background: white;
+    border-radius: 40px;
+    position: relative;
+    top: 275px;
+    left: 870px;
+}
+.right-conner::after{
+    content: "";
+    width: 30px;
+    height: 35px;
+    background: transparent;
+    position: absolute;
+    top: -50px;
+    left: 268px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 10px 10px 0 white;
+}
+.right-conner::before{
+    content: "";
+    width: 30px;
+    height: 35px;
+    background: transparent;
+    position: absolute;
+    top: 65px;
+    left: -46px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 10px 10px 0 white;
+}
+.right-conner .round{
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid white;
+    overflow: hidden;
+    position: relative;
+    left: 20px;
+    top: -65px;
+}
+.right-conner .round img{
+    display: inline;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.right-conner .round:hover{
+    z-index: 999;
+    transform: scale(1.30);
+    transition: all 2s;
+}
+.right-conner .r-2{
+    position: relative;
+    left: -5px;
+}
+.right-conner .r-3{
+    position: relative;
+    left: -30px;
+}
+.right-conner h3{
+    position: relative;
+    top: 10px;
+    left: 90px;
+}
+.right-conner .arwo{
+    position: relative;
+    top: -10px;
+    left: 250px;
+    font-size: 13px;
+}
+.right-conner h4{
+    position: relative;
+    top: -180px;
+    left: 140px;
+}
+.right-conner p{
+    font-size: 13px;
+    position: relative;
+    top: -180px;
+    left: 140px;
+}
+.section-2 {
+    width: 100%;
+    height: 10vh;
+    background: white;
+}
+.social-box{
+    position: relative;
+    left: 20px;
+    top: 20px;
+    background: white;
+    box-shadow: 0 0 2px black;
+    display: inline;
+    padding: 5px 16px;
+    border-radius: 15px;
+}
+.social-box label{
+    font-size: 15px;
+}
+.social-box a{
+    position: relative;
+    top: 2px;
+    color: #008cff;
+    padding: 0 5px;
+}
+.social-box a:hover{
+    color: #000000;
+}
+.copmpany img{
+    width: 90px;
+    position: relative;
+    left: 250px;
+    margin: 0 80px;
+    top: -10px;   
+    opacity: 0.5;
+}
+.copmpany img:hover{
+    transform: translateY(-5px);
+}
+.section-3{
+    width: 100%;
+    height: 70vh;
+    background: white;
+    overflow: hidden;
+}
+.section-3 h2{
+    font-size: 35px;
+    position: relative;
+    top: 20px;
+    left: 35px;
+}
+.section-3 p{
+    font-size: 15px;
+    position: relative;
+    left: 35px;
+    top: 25px;
+    margin-bottom: 50px;
+}
+.card{
+    width: 350px;
+    height: 500px;
+}
+.grid-card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    position: relative;
+    left: 35px;
+}
+.card img{
+    width: 100%;
+    height: 200px;
+    border-radius: 20px;
+}
+.card img:hover{
+    transform: scale(1.10);
+    box-shadow: 0 0 5px black;
+    transition: all 0.5s ease-in-out;
+}
+.card h2{
+    font-size: 25px;
+    position: relative;
+    left: 0px;
+    color: #5d5d5d;
+}
+.card .icon{
+    position: relative;
+    left: 0;
+    top: 20px;
+    font-size: 15px;
+    color: #5d5d5d;
+}
+.card .icons{
+    position: relative;
+    left: 285px;
+    top: -10px;
+    color: #ffffff;
+    background: #008cff;
+    display: inline;
+    padding: 5px 10px;
+    border-radius: 15px;
+}
+.section-4{
+    width: 100%;
+    max-width: 900px;
+    height: 70vh;
+    position: relative;
+    left: 200px;
+}
+.section-4 h2{
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.section-4 .title{
+    text-align: center;
+    font-size: 15px;
+    color: #5d5d5d;
+    margin-bottom: 30px;
+}
+.section-4 .box{
+    width: 300px;
+    height: 230px;
+    background: #f4f4f4;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: relative;
+    top: 90px;
+}
+.box .icon{
+    background: white;
+    display: inline;
+    padding: 10px 11px;
+    border-radius: 50%;
+    font-size: 15px;
+    position: relative;
+    top: 50px;
+    left: 30px;
+    color: #008cff;
+}
+.box h4{
+    font-size: 20px;
+    width: 40%;
+    position: relative;
+    top: 130px;
+    left: 30px;
+}
+.section-4 .big-box{
+    position: relative;
+    top: -240px;
+    height: 330px;
+    left: 300px;
+    background: #008cff;
+    overflow: hidden;
+}
+.big-box .round{
+    width: 220px;
+    height: 220px;
+    border-radius: none;
+    overflow: hidden;
+    position: relative;
+    top: -100px;
+    left: 120px;
+}
+.big-box .round img{
+    width: 400px;
+    object-fit: cover;
+}
+.big-box .icon{
+    position: relative;
+    top: -230px;
+}
+.big-box .outline{
+    background: none;
+    border: 1px solid white;
+    color: #f3f3f3;
+}
+.big-box h4{
+    position: relative;
+    top: -200px;
+    color: white;
+}
+.big-box p{
+    color: white;
+    position: relative;
+    top: -180px;
+    width: 75%;
+    left: 30px;
+}
+.big-box a{
+    position: relative;
+    top: -150px;
+    left: 30px;
+    color: white;
+}
+.section-4 .b-3{
+    position: relative;
+    top: -470px;
+    left: 600px;
+}
+.section-5{
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+}
+.section-5 img{
+    width: 370px;
+    position: relative;
+    left: -40px;
+}
+.section-5 .ad{
+    width: 300px;
+    height: 370px;
+    background: #008cff;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    top: 10px;
+    left: 20px;
+}
+.section-5 .box{
+    width: 300px;
+    height: 80px;
+    background: #f3f3f3;
+    border-radius: 15px;
+    position: relative;
+    top: 10px;
+    left: 20px;
+}
+.section-5 .box h2{
+    color: #008cff;
+    position: relative;
+    top: 30px;
+    left: 15px;
+}
+.section-5 .box p{
+    font-size: 15px;
+    position: relative;
+    left: 140px;
+    width: 40%;
+}
+.right-side{
+    position: relative;
+    top: -370px;
+    left: 350px;
+}
+.right-side .top{
+    font-size: 50px;
+}
+.right-side .top-title{
+    font-size: 15px;
+    line-height: 20px;
+    position: relative;
+    left: 255px;
+    width: 40%;
+    top: -50px;
+}
+.right-side .med{
+    position: relative;
+    top: -40px;
+    font-size: 65px;
+    font-weight: 600;
+}
+.right-side .under-title{
+    font-size: 15px;
+    width: 35%;
+    position: relative;
+    top: -30px;
+}
+.right-side .under{
+    font-size: 50px;
+    position: relative;
+    left: 430px;
+    top: -70px;
+}
+.section-5 .right-box{
+    background: url(img/sky.jpeg);
+    background-position: center;
+    background-size: cover;
+    width: 700px;
+    height: 80px;
+    border-radius: 15px;
+    position: relative;
+    top: -335px;
+    left: 350px;
+}
+.right-box h2{
+    font-size: black;
+    position: relative;
+    top: 25px;
+    left: 200px;
+}
+.right-box .arrow{
+    position: relative;
+    left: 430px;
+    top: -2px;
+}
